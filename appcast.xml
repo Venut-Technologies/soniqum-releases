@@ -6,6 +6,20 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.19.0</title>
+            <pubDate>Sat, 12 Dec 2026 15:05:58 +0300</pubDate>
+            <sparkle:version>2026121227</sparkle:version>
+            <sparkle:shortVersionString>0.19.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Исправлено</h3>
+<ul>
+<li>На iPhone и iPad поздний ответ поиска или загрузки строк не возвращает прежний список после смены запроса.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.19.0/Soniqum-0.19.0.dmg" length="43977311" type="application/octet-stream" sparkle:edSignature="AHkcW1fqUWiw6Jk76rlHMGdFfUi0rZJbb3SklJs57agELmihUr1TeWcMgFhQpQxUBXNv0PKZ+lHjAYvQD/atBQ=="/>
+        </item>
+        <item>
             <title>0.18.0</title>
             <pubDate>Sat, 28 Nov 2026 11:44:57 +0300</pubDate>
             <sparkle:version>2026112826</sparkle:version>
