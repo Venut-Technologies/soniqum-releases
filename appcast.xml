@@ -6,6 +6,23 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.22.0</title>
+            <pubDate>Tue, 15 Dec 2026 19:55:14 +0300</pubDate>
+            <sparkle:version>2026121532</sparkle:version>
+            <sparkle:shortVersionString>0.22.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Добавлено</h3>
+<ul>
+<li>На Mac в «Настройки… → Облака» можно выбрать папку или плейлист и загрузить копии на Яндекс Диск. Перед загрузкой Soniqum показывает объём и конфликты. Оригиналы остаются на диске Mac.</li>
+<li>Для одной папки можно включить автоматическую отправку новых файлов. Удаление оригинала на Mac не удаляет облачную копию.</li>
+<li>При первом подключении можно объединить две непустые библиотеки. Перед подтверждением проверь сводку в «Аккаунте». Ограничение после объединения — до 10 000 треков. Также действуют ограничения размера базы и снимка.</li>
+<li>В совместимой тестовой сборке для iPhone и iPad можно слушать треки из плейлистов с Mac через тот же аккаунт Dropbox или Яндекс Диска. Повторно выбирать облачную папку на телефоне не нужно. Обновление Mac не обновляет приложение на телефоне.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.22.0/Soniqum-0.22.0.dmg" length="44296897" type="application/octet-stream" sparkle:edSignature="yYqPwz5HqECxf3TZZeFo0JmkV1hvCBTZ+SAiVPpGxAjnSMKH+uNrNzdH1R8pFKiABA/2QO4MU2FW2SjmzvF2BA=="/>
+        </item>
+        <item>
             <title>0.21.0</title>
             <pubDate>Tue, 15 Dec 2026 10:14:38 +0300</pubDate>
             <sparkle:version>2026121530</sparkle:version>
