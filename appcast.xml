@@ -6,6 +6,24 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.22.1</title>
+            <pubDate>Wed, 16 Dec 2026 03:07:56 +0300</pubDate>
+            <sparkle:version>2026121634</sparkle:version>
+            <sparkle:shortVersionString>0.22.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Исправлено</h3>
+<ul>
+<li>Пробел в таблице запускает выбранный трек в плеере Soniqum и ставит его на паузу. Для «Быстрого просмотра» остаётся ⌘Y. Вернуть прежнее действие пробела можно в «Настройки» → «Вид и плеер» → «Пробел в таблице».</li>
+<li>Нажмите стрелку рядом с «Плейлистами», чтобы свернуть или раскрыть список. Длинный список прокручивается отдельно. Soniqum запоминает выбор.</li>
+<li>Окно настроек можно растянуть. Все разделы видны слева, а длинные списки прокручиваются. Управление синхронизацией переехало из «Аккаунта» в «Синхронизацию».</li>
+<li>В «Облаках» откройте «Загрузку». Soniqum подставит папку, выбранную при подключении Яндекс Диска. Папку на Mac и папку на Диске можно выбрать отдельно. Проверка уже существующих копий вынесена в «Копии».</li>
+<li>Soniqum проверяет содержимое облачных папок списком и повторно использует результаты проверки неизменившихся файлов. При подготовке видны этап и число проверенных файлов, при загрузке — объём, средняя скорость и оценка оставшегося времени.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.22.1/Soniqum-0.22.1.dmg" length="44363951" type="application/octet-stream" sparkle:edSignature="zQksc08YGiVn5l3/NTS4MFI0nLze6Z8kZjiJHOgNU3a2KOHi8jTHGPPkGORpbhjaTifQYanfZQyrdnRffXhhCA=="/>
+        </item>
+        <item>
             <title>0.22.0</title>
             <pubDate>Tue, 15 Dec 2026 19:55:14 +0300</pubDate>
             <sparkle:version>2026121532</sparkle:version>
