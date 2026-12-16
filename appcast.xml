@@ -6,6 +6,22 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.23.0</title>
+            <pubDate>Wed, 16 Dec 2026 05:23:00 +0300</pubDate>
+            <sparkle:version>2026121636</sparkle:version>
+            <sparkle:shortVersionString>0.23.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Добавлено</h3>
+<ul>
+<li>В боковой панели появился «Диггинг» (⌘5). Вставьте или перетащите ссылку на трек, добавьте заметку и сохраните находку. Музыкальную библиотеку открывать не нужно.</li>
+<li>Дважды нажмите на находку, чтобы прочитать её целиком или изменить заметку. Кнопка «Открыть источник» открывает ссылку в браузере.</li>
+</ul>
+<p>В этой версии находки хранятся только на этом Mac. С iPhone они пока не синхронизируются.</p>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.23.0/Soniqum-0.23.0.dmg" length="44572185" type="application/octet-stream" sparkle:edSignature="zwweEKiuES60oJBJ9T5yCsRX6iskVQrbHxslyhPhYUOs0krDrtMeNPksAJQlI7PNOzHWVNd0B/ABYqI8x+83BQ=="/>
+        </item>
+        <item>
             <title>0.22.1</title>
             <pubDate>Wed, 16 Dec 2026 03:07:56 +0300</pubDate>
             <sparkle:version>2026121634</sparkle:version>
