@@ -6,6 +6,22 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.31.0</title>
+            <pubDate>Thu, 24 Dec 2026 20:55:00 +0300</pubDate>
+            <sparkle:version>2026122448</sparkle:version>
+            <sparkle:shortVersionString>0.31.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac</h3>
+<ul>
+<li>В «Ассистенте» добавлен хаб интеграций: можно подключать официальные пресеты и свои MCP-серверы (<code>stdio</code> и <code>HTTP</code>) с хранением секретов в Keychain, включать чтение страниц через <code>web_fetch</code> для отдельного разговора и управлять подключениями без потери контекста переписки (в том числе через <code>@&lt;сервер&gt;</code> в сообщении).</li>
+<li>В карточках подтверждения планов, в «Изменениях» и в «Истории» отображается проверяемый источник каждого значения (внешний MCP-сервер или веб-домен), а при активных внешних подключениях без подтверждённого источника выводится пометка «источник не указан». Запись через внешние MCP по умолчанию запрещена.</li>
+<li>Исправлено появление лишних записей «Правки вне Soniqum» в «Истории» при первом чтении тегов облачных файлов.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.31.0/Soniqum-0.31.0.dmg" length="50215137" type="application/octet-stream" sparkle:edSignature="wxAWeFCx4XtMxdjxI2AudmvuTJI5JryxRx2qqd8uWg8zOjvhsSM0aT2IBYhcScSG+AsV1s8WWaas1KKM9AA9Cw=="/>
+        </item>
+        <item>
             <title>0.30.0</title>
             <pubDate>Thu, 24 Dec 2026 16:09:21 +0300</pubDate>
             <sparkle:version>2026122446</sparkle:version>
