@@ -6,6 +6,34 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.29.0</title>
+            <pubDate>Thu, 24 Dec 2026 04:24:39 +0300</pubDate>
+            <sparkle:version>2026122444</sparkle:version>
+            <sparkle:shortVersionString>0.29.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac</h3>
+<ul>
+<li>Добавлены стартовый экран для пустой библиотеки («Добавить папку…», «Подключить облако…»), экран «Ничего не найдено» со сбросом фильтра и подсветка при перетаскивании папок из Finder.</li>
+<li>Команды над выделенными треками и «Найти и заменить…» вынесены в верхнее меню «Трек» и «Правка»; добавлено меню «Справка» с поиском команд <code>⇧⌘/</code>, переходом на сайт, к списку изменений и к папке логов.</li>
+<li>В Инспекторе добавлены действия с обложками («Заменить…», «Сохранить…», «Удалить», перетаскивание и <code>⌘V</code>, бейдж размера и формата, замена и удаление у нескольких треков), кнопка удаления тега <code>×</code> у полей и пикер «+ Добавить тег…».</li>
+<li>Добавлены прогресс и отмена при уменьшении обложек и улучшено сжатие PNG в JPEG.</li>
+<li>Добавлены экспорт плейлистов (<code>.m3u8</code>, треклист <code>.txt</code>, таблица <code>.txt</code> как в rekordbox) и «Скопировать треклист» из контекстного меню боковой панели, плашки плейлиста и меню «Файл ▸ Экспортировать плейлист…».</li>
+<li>Добавлена автоматическая уборка старых снимков нативных тегов вне истории отмены.</li>
+<li>На вкладке «Трек → Качество» кнопка «Записать ReplayGain» больше не подрезается у нижней границы при стандартной высоте панели.</li>
+<li>На экране «Сейчас играет» и в Пункте управления macOS отображается обложка текущего трека.</li>
+</ul>
+<h3>На iPhone</h3>
+<ul>
+<li>На экране блокировки и в Пункте управления отображается обложка текущего трека и сбрасывается обложка предыдущего при смене трека.</li>
+<li>В «Диагностике → Дубли треков» показаны карточки счётчиков каталога, когда они измерены (треки, файлы, подключённые папки, общие облачные файлы, совпадения по аудио и треки без папки).</li>
+<li>В «Диггинге» и расширении «Поделиться» распознаются ссылки SoundCloud (<code>soundcloud.com</code> и <code>on.soundcloud.com</code>), а для коротких ссылок с подписью в списке показывается подпись.</li>
+<li>В отображении жанра убраны лишние внешние скобки (например, <code>(Deep House)</code> → <code>Deep House</code>).</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.29.0/Soniqum-0.29.0.dmg" length="47737883" type="application/octet-stream" sparkle:edSignature="ONXL0dJMovDI4OYmnzsnbg1824csFE/CJAKPHDfazqYRz5UZ6jnR5BkmEGySibD8QHTpAknS6bCdt32BFfr2DQ=="/>
+        </item>
+        <item>
             <title>0.28.0</title>
             <pubDate>Wed, 23 Dec 2026 03:07:46 +0300</pubDate>
             <sparkle:version>2026122342</sparkle:version>
