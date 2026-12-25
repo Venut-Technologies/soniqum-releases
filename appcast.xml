@@ -6,6 +6,29 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.33.0</title>
+            <pubDate>Fri, 25 Dec 2026 13:13:22 +0300</pubDate>
+            <sparkle:version>2026122552</sparkle:version>
+            <sparkle:shortVersionString>0.33.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac и iPhone</h3>
+<ul>
+<li>В «Облаках» у каждой подключённой папки показаны сервис, номер аккаунта (если их несколько), число треков, статус <code>• Нужен повторный вход</code> и меню <code>•••</code> с действиями «Войти снова» и «Убрать папку…» (на iPhone также свайп влево «Убрать…»).</li>
+<li>Отключение облачной папки не трогает файлы в облаке. Без синхронизации каталога записи без других копий удаляются сразу, а с синхронизацией можно выбрать «Убрать папку (оставить треки)» или «Убрать и скрыть N треков без файлов».</li>
+<li>При нажатии «Выйти» у аккаунта с подключёнными папками предлагается выбор между «Выйти и убрать N папок» и «Только выйти (оставить папки)».</li>
+</ul>
+<h3>Mac</h3>
+<ul>
+<li>В контекстном меню облачной папки в боковой панели скрыт пункт «Показать в Finder».</li>
+<li>Исправлена вертикальная обрезка списка папок раздела «Библиотека» над «Плейлистами».</li>
+<li>В «Ассистенте» исправлен запуск агентов (Codex, Claude и своих подключений) при открытии приложения из Finder или после автообновления, добавлен переход ко входу в браузере при запросе авторизации и заменены технические сообщения об ошибках на понятные подсказки.</li>
+<li>В «Настройках ▸ Ассистент» добавлена команда отдельной установки CLI Antigravity с кнопкой «Скопировать команду» и убрана повторная подпись «Не задан» в блоке ключа Anthropic.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.33.0/Soniqum-0.33.0.dmg" length="50420691" type="application/octet-stream" sparkle:edSignature="QGdzSpAlR8XCWnQnHbgv2q+Hv7uO3vTB8OHND9/MjmxV2iWXBAor1FsUgX101V4NaCgOFcRzUrQ26gPGpOwPCQ=="/>
+        </item>
+        <item>
             <title>0.32.0</title>
             <pubDate>Fri, 25 Dec 2026 03:08:12 +0300</pubDate>
             <sparkle:version>2026122550</sparkle:version>
