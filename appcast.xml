@@ -6,6 +6,20 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.34.2</title>
+            <pubDate>Fri, 25 Dec 2026 20:24:12 +0300</pubDate>
+            <sparkle:version>2026122558</sparkle:version>
+            <sparkle:shortVersionString>0.34.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac и iPhone</h3>
+<ul>
+<li>Исправлена ошибка синхронизации «Диггинга» после удаления находки с несохранёнными на сервере правками полей.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.34.2/Soniqum-0.34.2.dmg" length="50576406" type="application/octet-stream" sparkle:edSignature="kxanKH8D0yVLejjL7fNR5HgsnRsKfIwMXRd1EbGQZNzLlePAQ9F4fHZTw1R6ioiSJxrRWdVK+TSKFkILYTstAg=="/>
+        </item>
+        <item>
             <title>0.34.1</title>
             <pubDate>Fri, 25 Dec 2026 19:10:22 +0300</pubDate>
             <sparkle:version>2026122556</sparkle:version>
