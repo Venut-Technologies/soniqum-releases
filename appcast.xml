@@ -6,6 +6,30 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.34.0</title>
+            <pubDate>Fri, 25 Dec 2026 15:12:36 +0300</pubDate>
+            <sparkle:version>2026122554</sparkle:version>
+            <sparkle:shortVersionString>0.34.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac и iPhone</h3>
+<ul>
+<li>В «Диггинге» ссылки с 10 музыкальных площадок (SoundCloud, Beatport, Bandcamp, YouTube, Traxsource, Juno Download, Discogs, Spotify, Apple Music, Яндекс Музыка) и короткие ссылки разворачиваются автоматически: отображаются цветной значок площадки, исполнитель, название и версия или заголовок страницы.</li>
+<li>Найденные по ссылке треки сопоставляются с библиотекой: при точном совпадении версии показывается отметка «✓ В библиотеке» с кнопками «Слушать» и «Показать в Библиотеке», при другом миксе — «Другая версия» и «Показать копию».</li>
+<li>Раздел «Аккаунт» и кнопка «Войти…» теперь всегда видны в настройках без скрытых переключателей. После входа пустая библиотека подключается сразу, а синхронизация «Диггинга» включается автоматически и подхватывает ранее сохранённые локальные находки.</li>
+</ul>
+<h3>Mac</h3>
+<ul>
+<li>В инспекторе «Диггинга» появилась карточка найденной копии в библиотеке с кнопками «Слушать» и «Показать в Библиотеке».</li>
+</ul>
+<h3>На iPhone</h3>
+<ul>
+<li>Карточка находки в «Диггинге» объединяет найденную копию в библиотеке, правку исполнителя, названия и версии, ссылку на источник и заметку.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.34.0/Soniqum-0.34.0.dmg" length="50565924" type="application/octet-stream" sparkle:edSignature="vmk/XEhcEUGLx7YZkhhQyqkLSfdtb1YoGxmxSw5iXboLbIOUeylZu0KtzXsuy4oWpusB1H3y2p05IMjEHzghDQ=="/>
+        </item>
+        <item>
             <title>0.33.0</title>
             <pubDate>Fri, 25 Dec 2026 13:13:22 +0300</pubDate>
             <sparkle:version>2026122552</sparkle:version>
