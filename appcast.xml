@@ -6,6 +6,24 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.35.0</title>
+            <pubDate>Sat, 26 Dec 2026 01:19:26 +0300</pubDate>
+            <sparkle:version>2026122660</sparkle:version>
+            <sparkle:shortVersionString>0.35.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac и iPhone</h3>
+<ul>
+<li>Компактные обзорные волны (<code>wave400</code>) автоматически отправляются с Mac при новых и фоновых загрузках в Яндекс Диск, а также досылаются для уже загруженных треков с локальным файлом на Mac.</li>
+</ul>
+<h3>На iPhone</h3>
+<ul>
+<li>В списках библиотеки и плейлистов обзорные волны синхронизированных треков показываются сразу без скачивания аудио — и с подключённой папкой Яндекс Диска, и без неё.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.35.0/Soniqum-0.35.0.dmg" length="50635823" type="application/octet-stream" sparkle:edSignature="za7s5QL+doDS/xaiQwSjmC0xE0YA7zpvYrlV12FD2lZ0yzN+XdrtP7QyCgIXvn0VJjt2DG9tv6JzskxY64nTBw=="/>
+        </item>
+        <item>
             <title>0.34.2</title>
             <pubDate>Fri, 25 Dec 2026 20:24:12 +0300</pubDate>
             <sparkle:version>2026122558</sparkle:version>
