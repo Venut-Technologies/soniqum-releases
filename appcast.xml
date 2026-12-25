@@ -6,6 +6,20 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.35.1</title>
+            <pubDate>Sat, 26 Dec 2026 02:23:07 +0300</pubDate>
+            <sparkle:version>2026122662</sparkle:version>
+            <sparkle:shortVersionString>0.35.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac и iPhone</h3>
+<ul>
+<li>В «Диггинге» исправлено разворачивание ссылок Яндекс Музыки и SoundCloud (включая премьеры, репосты лейблов и находки, отправленные без связи с SoundCloud), а ранее не распознанные находки обновляются автоматически.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.35.1/Soniqum-0.35.1.dmg" length="51085052" type="application/octet-stream" sparkle:edSignature="D2FjbpfhQSn6MXaFP6BJhiqOoppNaahoA0l3YhMbCoT7T879qr2Dd9+XZ7e66AbHMyqJE/8LVyL+j50ahnK+CA=="/>
+        </item>
+        <item>
             <title>0.35.0</title>
             <pubDate>Sat, 26 Dec 2026 01:19:26 +0300</pubDate>
             <sparkle:version>2026122660</sparkle:version>
