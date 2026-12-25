@@ -6,6 +6,24 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.34.1</title>
+            <pubDate>Fri, 25 Dec 2026 19:10:22 +0300</pubDate>
+            <sparkle:version>2026122556</sparkle:version>
+            <sparkle:shortVersionString>0.34.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac и iPhone</h3>
+<ul>
+<li>Исправлена синхронизация распознанных по ссылкам и отредактированных полей трека в «Диггинге».</li>
+</ul>
+<h3>На iPhone</h3>
+<ul>
+<li>В карточке находки в «Диггинге» выровнены подписи кнопок «Слушать» и «Показать в Библиотеке».</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.34.1/Soniqum-0.34.1.dmg" length="50566344" type="application/octet-stream" sparkle:edSignature="4EDZt8h7V6YXXAgAiVsAk3vbywtXQ353S8Bnk9ZUb9q5TSXmX2arvTmRjuESvomShCxDbSpg4eUs8+QqQPOGBw=="/>
+        </item>
+        <item>
             <title>0.34.0</title>
             <pubDate>Fri, 25 Dec 2026 15:12:36 +0300</pubDate>
             <sparkle:version>2026122554</sparkle:version>
