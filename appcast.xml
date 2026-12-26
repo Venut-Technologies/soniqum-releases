@@ -6,6 +6,25 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.36.0</title>
+            <pubDate>Sat, 26 Dec 2026 07:24:24 +0300</pubDate>
+            <sparkle:version>2026122664</sparkle:version>
+            <sparkle:shortVersionString>0.36.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac и iPhone</h3>
+<ul>
+<li>В «Диггинге» добавлено прямое получение исполнителя, названия и версии трека по ссылкам Яндекс Музыки (веб-страница не всегда отдаёт их клиентам), а ранее не распознанные находки автоматически переобновляются.</li>
+</ul>
+<h3>Mac</h3>
+<ul>
+<li>В постоянном мини-плеере внизу окна вместо плоской полоски прогресса отображается трёхполосная обзорная волна трека (включая облачную <code>wave400</code>) с подсветкой проигранной части, красным курсором и перемоткой кликом или перетаскиванием.</li>
+<li>Исправлена привязка локальной папки библиотеки к папке Яндекс Диска и Dropbox при включённой синхронизации: облачная копия наполняется и сопоставляется автоматически, а в боковой панели «Библиотеки» отображается одна общая папка вместо двух отдельных строк.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.36.0/Soniqum-0.36.0.dmg" length="50582159" type="application/octet-stream" sparkle:edSignature="zeeDBC940bIjKMsDsk1Xj4j4xiJjmVLIBfUAfNvM+A0kQGw+A9LnP2cFP1FmZE4Dr4XJgd3blQMcKeJyyxe4CA=="/>
+        </item>
+        <item>
             <title>0.35.1</title>
             <pubDate>Sat, 26 Dec 2026 02:23:07 +0300</pubDate>
             <sparkle:version>2026122662</sparkle:version>
