@@ -6,6 +6,27 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.37.0</title>
+            <pubDate>Sat, 26 Dec 2026 17:27:01 +0300</pubDate>
+            <sparkle:version>2026122666</sparkle:version>
+            <sparkle:shortVersionString>0.37.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>На iPhone</h3>
+<ul>
+<li>В «Библиотеке» и плейлистах синхронизированная обзорная волна видна без скачивания трека. Soniqum берёт BPM и тональность из тегов, а недостающие значения — из синхронизированных результатов анализа.</li>
+<li>Если Soniqum не смог проверить вход в аккаунт на заблокированном iPhone, приложение повторит проверку после разблокировки.</li>
+<li>Потяните список в «Диггинге» вниз, чтобы обновить его. При включённой синхронизации «Диггинга» Soniqum запросит новые находки из аккаунта.</li>
+</ul>
+<h3>Mac</h3>
+<ul>
+<li>В мини-плеере при перемотке трека на паузе курсор и время обновляются сразу.</li>
+<li>В таблице «Диггинга» текст в колонках «Исполнитель» и «Статус» выровнен по вертикали по центру строки.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.37.0/Soniqum-0.37.0.dmg" length="50598267" type="application/octet-stream" sparkle:edSignature="29ucV7kVsafUqAWBXKMrx7smscYddgl+zz/A2V60Uj7uF/O6/kV3QgrCHTLoPYBUCZGUac1sKA/DcZMqJMgTBw=="/>
+        </item>
+        <item>
             <title>0.36.0</title>
             <pubDate>Sat, 26 Dec 2026 07:24:24 +0300</pubDate>
             <sparkle:version>2026122664</sparkle:version>
