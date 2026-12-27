@@ -6,6 +6,21 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.37.1</title>
+            <pubDate>Sun, 27 Dec 2026 21:56:39 +0300</pubDate>
+            <sparkle:version>2026122768</sparkle:version>
+            <sparkle:shortVersionString>0.37.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac, iPhone и iPad</h3>
+<ul>
+<li>При объединении библиотек Soniqum быстрее готовит список обложек для синхронизации.</li>
+<li>Исправлена ошибка, из-за которой после объединения больших библиотек синхронизация могла остановиться и не возобновиться при следующем запуске Soniqum.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.37.1/Soniqum-0.37.1.dmg" length="50628386" type="application/octet-stream" sparkle:edSignature="PvNPfDmpLi6RFnci2QCaYDmoooR3AW/lZU8QXEvObf3xOzNNB9SfRc6EGAKgI3UZ3+4PmVvVycsKtclxY3bpAA=="/>
+        </item>
+        <item>
             <title>0.37.0</title>
             <pubDate>Sat, 26 Dec 2026 17:27:01 +0300</pubDate>
             <sparkle:version>2026122666</sparkle:version>
