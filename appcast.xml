@@ -6,6 +6,20 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.37.2</title>
+            <pubDate>Mon, 28 Dec 2026 20:43:27 +0300</pubDate>
+            <sparkle:version>2026122870</sparkle:version>
+            <sparkle:shortVersionString>0.37.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac, iPhone и iPad</h3>
+<ul>
+<li>При первом объединении библиотек Soniqum распознаёт одинаковые копии трека на Mac и в облаке. При точном совпадении без конфликта запись не дублируется.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.37.2/Soniqum-0.37.2.dmg" length="50775950" type="application/octet-stream" sparkle:edSignature="LeuiL+8CsAd0N8jj8E+ta+pAvqVB5Q4HEa4zjs2/x73uI0TgoUhvwPN+ekaBPwRy0rVV1Ds4hBPNvuIi+xuvCQ=="/>
+        </item>
+        <item>
             <title>0.37.1</title>
             <pubDate>Sun, 27 Dec 2026 21:56:39 +0300</pubDate>
             <sparkle:version>2026122768</sparkle:version>
