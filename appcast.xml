@@ -6,6 +6,22 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.38.0</title>
+            <pubDate>Tue, 29 Dec 2026 05:52:13 +0300</pubDate>
+            <sparkle:version>2026122972</sparkle:version>
+            <sparkle:shortVersionString>0.38.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac</h3>
+<ul>
+<li>В настройках «Ассистента» при добавлении и правке своего агента или MCP-сервера больше не открывается пустое окно.</li>
+<li>В «Ассистенте» и через MCP можно создавать умные плейлисты, менять условия отбора и порядок треков. В «Ассистенте» изменения видны до применения. Каждое действие можно отменить.</li>
+<li>«Ассистент» и клиенты MCP могут искать находки в «Диггинге», добавлять текст и ссылки, менять заметку, исполнителя, название и версию трека. При первом обращении Soniqum отдельно запрашивает доступ к находкам текущего аккаунта.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.38.0/Soniqum-0.38.0.dmg" length="51339152" type="application/octet-stream" sparkle:edSignature="q13tjPDtk8HKz6mv+qM5KC+TgbfLENT+lz5P/EXz7HGWB+1LymLHO6GAvNTxMubE61ZFN6eMC+Vq9mSHverCBg=="/>
+        </item>
+        <item>
             <title>0.37.2</title>
             <pubDate>Mon, 28 Dec 2026 20:43:27 +0300</pubDate>
             <sparkle:version>2026122870</sparkle:version>
