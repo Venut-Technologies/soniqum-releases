@@ -6,6 +6,22 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.39.0</title>
+            <pubDate>Wed, 30 Dec 2026 23:18:29 +0300</pubDate>
+            <sparkle:version>2026123076</sparkle:version>
+            <sparkle:shortVersionString>0.39.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac</h3>
+<ul>
+<li>На «Главной» (⌘0) появилась «Моя волна». Она играет музыку из вашей библиотеки и со временем чередует знакомые треки с теми, которые вы ещё не включали или давно не слушали. Для недавних добавлений есть отдельная подборка.</li>
+<li>Закрепите на «Главной» плейлист из библиотеки или попросите ассистента включить его по названию. «Продолжить слушать» возвращает к месту, где вы остановились, даже после перезапуска приложения.</li>
+<li>В нижнем плеере можно открыть очередь, перемешать треки и включить повтор. На «Главной» во время воспроизведения виден спектр звука.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.39.0/Soniqum-0.39.0.dmg" length="51379837" type="application/octet-stream" sparkle:edSignature="puuGnkwrVIounmb0mKKVXnKsnqq9gGqrcRqdC3d/L1DXY0YYCcexmg5H/LgV75HqA1Zw/vyVO4Ef1tysureKBg=="/>
+        </item>
+        <item>
             <title>0.38.1</title>
             <pubDate>Wed, 30 Dec 2026 06:30:05 +0300</pubDate>
             <sparkle:version>2026123074</sparkle:version>
