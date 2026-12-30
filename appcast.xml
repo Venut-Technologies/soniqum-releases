@@ -6,6 +6,34 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.38.1</title>
+            <pubDate>Wed, 30 Dec 2026 06:30:05 +0300</pubDate>
+            <sparkle:version>2026123074</sparkle:version>
+            <sparkle:shortVersionString>0.38.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac, iPhone и iPad</h3>
+<ul>
+<li>«Диггинг» теперь распознаёт версию микса в заголовках Beatport с указанием лейбла. В названии трека больше нет лейбла и текста магазина.</li>
+<li>Если Яндекс Музыка просит пройти проверку на робота, «Диггинг» больше не подставляет «Yandex» вместо названия трека.</li>
+<li>В «Облаках» окна отключения папки и выхода из аккаунта показывают кнопку «Отмена».</li>
+</ul>
+<h3>Mac</h3>
+<ul>
+<li>При перемотке трека на паузе в мини-плеере курсор сразу двигается и на мини-волне в строке таблицы.</li>
+<li>В таблице «Диггинга» подпись <code>WEB</code> на значке источника больше не упирается в края плашки.</li>
+<li>После массового сохранения и отмены правок тегов в больших MP3-файлах Soniqum сразу освобождает временную память.</li>
+</ul>
+<h3>iPhone и iPad</h3>
+<ul>
+<li>На iPad кнопки плейлистов, переключения разделов и аккаунта собраны в одну верхнюю панель и больше не перекрывают вкладки «Библиотека», «Облака» и «Поиск» в книжной ориентации.</li>
+<li>На iPhone счётчики треков в списке плейлистов сразу обновляются после отключения облачной папки со скрытием треков без файлов.</li>
+<li>На iPhone списки треков внутри жанра, альбома и исполнителя прокручиваются выше мини-плеера и панели вкладок. В открытом плейлисте кнопка изменения порядка перенесена в меню <code>•••</code>, чтобы заголовок не обрезался.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.38.1/Soniqum-0.38.1.dmg" length="51204077" type="application/octet-stream" sparkle:edSignature="5yfXYQRbmoHFSI0nNnMYdBDMxPITi3y7s1Y1axO8NrCP4bokqcUG5hWEn5JFme2/M1+Dj8nnRO/4PB1nXLZvCQ=="/>
+        </item>
+        <item>
             <title>0.38.0</title>
             <pubDate>Tue, 29 Dec 2026 05:52:13 +0300</pubDate>
             <sparkle:version>2026122972</sparkle:version>
