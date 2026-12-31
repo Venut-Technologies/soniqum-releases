@@ -6,6 +6,26 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.40.0</title>
+            <pubDate>Thu, 31 Dec 2026 05:18:19 +0300</pubDate>
+            <sparkle:version>2026123178</sparkle:version>
+            <sparkle:shortVersionString>0.40.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac, iPhone и iPad</h3>
+<ul>
+<li>Из меню «Справка» на Mac и из раздела «Аккаунт» на iPhone и iPad можно отправить сообщение об ошибке или идею и при желании приложить обезличенный числовой техснимок без названий треков и путей. В разделе «Мои обращения» видны статус и ответ команды, а до входа черновик сохраняется в файл.</li>
+</ul>
+<h3>Mac</h3>
+<ul>
+<li>В «Ассистенте» пресет Codex теперь запрашивает подтверждение перед созданием и правкой плейлистов вместо ошибочной блокировки, показывает понятные названия шагов и выводит текст после вызовов инструментов отдельным сообщением с отрисовкой таблиц и блоков кода.</li>
+<li>В шапке «Ассистента» и в его настройках появился выбор модели и глубины рассуждений, а также локальная установка адаптера Codex для быстрого запуска и вход через ChatGPT.</li>
+<li>Если в «Ассистенте» или MCP ещё нет нужного инструмента, агент может подготовить карточку обращения прямо в разговоре — она уходит только после нажатия «Отправить».</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.40.0/Soniqum-0.40.0.dmg" length="52264563" type="application/octet-stream" sparkle:edSignature="yMtfOjcytHnCJHhnLthLHKTHQL1WtbQ/cAhgi/qF4bPCP3ZEOfK+DV+l71hMxZ2zW3PbVx8fbfPYgbIHp5t8CQ=="/>
+        </item>
+        <item>
             <title>0.39.0</title>
             <pubDate>Wed, 30 Dec 2026 23:18:29 +0300</pubDate>
             <sparkle:version>2026123076</sparkle:version>
