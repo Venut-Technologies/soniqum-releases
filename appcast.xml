@@ -6,6 +6,22 @@
         <description>Soniqum updates</description>
         <language>en</language>
         <item>
+            <title>0.41.0</title>
+            <pubDate>Thu, 31 Dec 2026 08:03:43 +0300</pubDate>
+            <sparkle:version>2026123180</sparkle:version>
+            <sparkle:shortVersionString>0.41.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Mac</h3>
+<ul>
+<li>На Главной появились «Мои плейлисты». Нажмите на обложку, чтобы посмотреть треки, или на кнопку воспроизведения, чтобы послушать плейлист по порядку. Здесь же можно создать плейлист и закрепить любимые.</li>
+<li>Из развёрнутого плеера можно добавить звучащий трек в новый или существующий плейлист.</li>
+<li>Mac сохраняет в локальной истории, какие фрагменты трека прозвучали за последние 12 месяцев. Пропущенные при перемотке участки в историю не попадают.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/Venut-Technologies/soniqum-releases/releases/download/v0.41.0/Soniqum-0.41.0.dmg" length="52314957" type="application/octet-stream" sparkle:edSignature="xRnorn+5i3I9Dnw3UVaclsrNFCWDSoUNKxasFSXD6OvHOKV+cnlF1BtyuMTq2miPkOR6KaMgVCBzoBSAtVTCDQ=="/>
+        </item>
+        <item>
             <title>0.40.0</title>
             <pubDate>Thu, 31 Dec 2026 05:18:19 +0300</pubDate>
             <sparkle:version>2026123178</sparkle:version>
